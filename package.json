@@ -1,0 +1,22 @@
+{
+  "name": "boilergen",
+  "version": "1.0.0",
+  "description": "Fast full-stack app scaffolding with modern stacks and smart defaults",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "boilergen": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": ["scaffold", "boilerplate", "generator", "cli", "react", "nextjs", "typescript"],
+  "author": "Gilfoyle",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "prompts": "^2.4.2"
+  }
+}
